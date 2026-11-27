@@ -1,0 +1,13 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Server (UTC)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <module name="book-reader-server" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="com.bookreader.server.BookReaderServerApplication" />
+    <option name="VM_PARAMETERS" value="-Duser.timezone=UTC" />
+    <envs>
+      <env name="PORT" value="8081" />
+    </envs>
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

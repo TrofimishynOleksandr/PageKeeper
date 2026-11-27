@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The course server runs locally over plain HTTP (emulator: 10.0.2.2, phone: the laptop's IP in Wi-Fi).
+     For a production server use HTTPS and remove this permission. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
